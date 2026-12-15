@@ -9,16 +9,11 @@ class Solution:
                 a.append(x)
                 x=x[1:]
                 l+=1
-        y=[]
-        for i in a:
-            i=set(i)
-            y.append(i)
         c=0
-        for i in y:
-            if len(i)==3:
+        for i in a:
+            if len(set(i))==3:
                 c+=1
         return c
-
 
 
                 
